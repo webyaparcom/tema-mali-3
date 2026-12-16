@@ -1,7 +1,7 @@
 {
   "name": "Mizan Mali Müşavirlik",
   "short_name": "Mizan Mali M",
-  "description": "Mizan Mali Müşavirlik: beyanname, bordro, defter kayıtları ve şirket kuruluşu; beyanname takvimi ve ofis randevusu. Demo site; içerik kurgusaldır.",
+  "description": "Mizan Mali Müşavirlik: beyanname, bordro, defter kayıtları ve şirket kuruluşu; beyanname takvimi ve ofis randevusu.; içerik kurgusaldır.",
   "start_url": "/tr/",
   "scope": "/",
   "display": "standalone",
